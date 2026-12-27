@@ -48,7 +48,7 @@ spawning anything.
 composer install
 cp config.example.json config.json
 # edit config.json: enable the reviewers you have installed
-bin/llm-review-panel review path/to/plan.md --dry-run   # verify config
+bin/llm-review-panel review examples/plan.md --dry-run   # verify config with the sample plan
 bin/llm-review-panel review path/to/plan.md
 ```
 
